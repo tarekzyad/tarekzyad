@@ -10,6 +10,12 @@
 
 ---
 
+<div align="center">
+  <img src="./dist/dragon-dark.svg" width="100%" alt="Dragon flying over my contribution graph" />
+</div>
+
+---
+
 <h2 align="center">About</h2>
 
 <p align="center">
@@ -55,6 +61,14 @@
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,c,go,rust,typescript,javascript,nodejs,fastify,nestjs,react,postgres,mongodb,redis,docker,git,linux&perline=9" alt="Tech stack icons" />
+</div>
+
+---
+
+<h2 align="center">GitHub Statistics</h2>
+
+<div align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph and statistics" />
 </div>
 
 ---
