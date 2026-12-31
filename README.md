@@ -11,7 +11,7 @@
 ---
 
 <div align="center">
-  <img src="./dist/dragon-dark.svg" width="100%" alt="Dragon flying over my contribution graph" />
+ <img src="./dist/snake-dark.svg" width="100%" alt="Snake eating my contribution graph" />
 </div>
 
 ---
