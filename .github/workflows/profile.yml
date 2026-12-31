@@ -15,11 +15,12 @@ jobs:
       - uses: actions/checkout@v4
 
       - uses: phamdung2301/contribution-dragon@main
+        env:
+          DRAGON_OUT_DARK: dist/dragon-dark.svg
+          DRAGON_OUT_LIGHT: dist/dragon-light.svg
         with:
           user: ${{ github.repository_owner }}
           token: ${{ secrets.GITHUB_TOKEN }}
-          out-dark: dist/dragon-dark.svg
-          out-light: dist/dragon-light.svg
 
       - uses: yoshi389111/github-profile-3d-contrib@latest
         env:
