@@ -60,7 +60,7 @@
 <h2 align="center">Tech Stack</h2>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,c,go,rust,typescript,nodejs,fastify,nestjs,react,postgres,mongodb,redis,docker,git,linux&perline=9" alt="Tech stack icons" />
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,c,go,rust,typescript,nodejs,nestjs,react,postgres,mongodb,redis,docker,git,linux&perline=9" alt="Tech stack icons" />
 </div>
 
 ---
