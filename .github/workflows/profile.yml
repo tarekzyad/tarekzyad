@@ -14,13 +14,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: phamdung2301/contribution-dragon@main
-        env:
-          DRAGON_OUT_DARK: dist/dragon-dark.svg
-          DRAGON_OUT_LIGHT: dist/dragon-light.svg
+      - uses: Platane/snk/svg-only@v3
         with:
-          user: ${{ github.repository_owner }}
-          token: ${{ secrets.GITHUB_TOKEN }}
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-dark.svg?palette=github-dark
 
       - uses: yoshi389111/github-profile-3d-contrib@latest
         env:
